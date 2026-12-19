@@ -13,6 +13,7 @@
 | [**retro-konsol**](https://github.com/CoskunGulcicek/retro-konsol) | İki kartuşlu tarayıcı konsolu: Bloklar ve Tuğla · A two-cartridge browser console |
 | [**polaroid-duvari**](https://github.com/CoskunGulcicek/polaroid-duvari) | Bağımlılıksız, sürüklenebilir polaroid galerisi · A dependency-free polaroid wall |
 | [**ascii-kamera**](https://github.com/CoskunGulcicek/ascii-kamera) | Kamerayı canlı ASCII'ye çeviren tarayıcı uygulaması · Live webcam to ASCII |
+| [**zamanli-isler**](https://github.com/CoskunGulcicek/zamanli-isler) | .NET 8 ile cron zamanlamalı arka plan işleri ve dayanıklı entegrasyonlar · Cron-scheduled .NET 8 worker with resilient integrations |
 
 ### Kullandıklarım · Stack
 

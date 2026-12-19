@@ -1,8 +1,8 @@
 <a href="https://coskungulcicek.com"><img src="assets/header.svg" alt="CG — Coşkun Gülçiçek" width="100%"></a>
 
-**Merhaba, ben Coşkun.** 2013'ten beri profesyonel olarak yazılım geliştiriyorum. Çoğunlukla .NET ile REST servisleri, arka planda çalışan işler ve başka sistemlerle konuşan entegrasyonlar yazıyorum. Kod yazmaya 2005'te hobi olarak başladım, hâlâ da hobi olarak yazıyorum.
+**Merhaba, ben Coşkun.** 2013'ten beri profesyonel olarak yazılım geliştiriyorum. Çoğunlukla .NET ile REST servisleri, arka planda çalışan işler ve başka sistemlerle konuşan entegrasyonlar yazıyorum. Kod yazmaya 2005'te başladım, 14 yıldır profesyonel olarak yazıyorum.
 
-*Hi, I'm Coşkun.* I've been building software professionally since 2013, mostly REST services, background jobs and integrations with other systems in .NET. I started coding as a hobby in 2005, and it still is one.
+*Hi, I'm Coşkun.* I've been building software professionally since 2013, mostly REST services, background jobs and integrations with other systems in .NET. I started coding in 2005, I am coding as a professional since 2013.
 
 ### Kurcaladıklarım · Side projects
 
